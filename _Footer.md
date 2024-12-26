@@ -1,7 +1,13 @@
 
 Golden Cedar Consulting. (2023). Agriculture sector profile 2023. Golden Cedar Consulting. https://goldenced.ca/wp-content/uploads/2023/09/agriculture-sector-profile-2023.pdf
+
 Government of British Columbia. (2023). Agriculture brochure: Ministry of Jobs, Economic Development, and Innovation. Government of British Columbia. https://www.britishcolumbia.ca/wp-content/uploads/RS3283_2977_MinistryJEDI_Agriculture-Brochure-8-pagerOct2023BF_WEB_CA.pdf
+
 Regional District of Okanagan-Similkameen. (n.d.). Organic waste disposal program. https://www.rdos.bc.ca/solid-waste/organic-waste-disposal-program/
-CTV News. (2023, October 1). B.C. farmer behind Ugly Produce Day spreading appreciation for misshapen veggies. https://bc.ctvnews.ca/b-c-farmer-behind-ugly-produce-day-spreading-appreciation-for-misshapen-veggies-1.6592928
+CTV News. (2023, October 1). 
+
+B.C. farmer behind Ugly Produce Day spreading appreciation for misshapen veggies. https://bc.ctvnews.ca/b-c-farmer-behind-ugly-produce-day-spreading-appreciation-for-misshapen-veggies-1.6592928
+
 Entrepreneur Talks. (2023, September 29). Creating innovative farming solutions for sustainability: Interview with leading expert [Video]. YouTube. https://youtu.be/TmZCiVvRJq4
+
 Biotech Insights. (2023, October 1). Exploring advancements in agricultural biotechnology [Video]. YouTube. https://www.youtube.com/watch?v=ZugYm_UP0z4
